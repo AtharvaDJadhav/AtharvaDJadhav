@@ -1,53 +1,82 @@
 <div align="center">
 
-# ATHARVA JADHAV
+```text
+ █████╗ ████████╗██╗  ██╗ █████╗ ██████╗ ██╗   ██╗ █████╗ 
+██╔══██╗╚══██╔══╝██║  ██║██╔══██╗██╔══██╗██║   ██║██╔══██╗
+███████║   ██║   ███████║███████║██████╔╝██║   ██║███████║
+██╔══██║   ██║   ██╔══██║██╔══██║██╔══██╗╚██╗ ██╔╝██╔══██║
+██║  ██║   ██║   ██║  ██║██║  ██║██║  ██║ ╚████╔╝ ██║  ██║
+╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝  ╚═══╝  ╚═╝  ╚═╝
+```
 
-**Full-Stack & Creative Frontend Developer · CSE (AI & ML) Undergrad**
+`// CODE AS FORM · MOTION AS STRUCTURE · SYSTEM AS ART`
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://atharvadjadhav.github.io/Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-[![GitHub](https://img.shields.io/badge/GITHUB-222222?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AtharvaDJadhav)
+[PORTFOLIO](https://atharvadjadhav.github.io/Portfolio/) &nbsp;&nbsp;✦&nbsp;&nbsp; [GITHUB](https://github.com/AtharvaDJadhav) &nbsp;&nbsp;✦&nbsp;&nbsp; [LINKEDIN](https://www.linkedin.com/)
 
 </div>
 
 ---
 
-### `// ABOUT`
+```text
+[ 00 ] MANIFESTO ─────────────────────────────────────────────────────────────
 
-Second-year B.E. Computer Science & Engineering (AI & ML) student in Mumbai, India. I build responsive, high-contrast web interfaces with smooth motion design alongside full-stack Node.js and SQL applications.
-
-- **Current Focus:** Full-stack web development, AI workflow integrations, and interactive frontend motion.
-- **Hackathons:** Team Lead for **Team Horizon** (Smart India Hackathon 2026 National Evaluation Round).
-- **Open To:** Web Development & Full-Stack Internships.
-
----
-
-### `// FEATURED WORK`
-
-| Project | Description | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **Smart Roster System** | Automated shift scheduling & conflict-detection web app with an AI command chatbot and Excel/PDF export. | `Node.js` `Express` `MySQL` `Gemini API` | [Repo](https://github.com/AtharvaDJadhav/smart-roster-system) · [Live](https://smart-roster-system-2.onrender.com) |
-| **CivicSync (NagarDrishti)** | Crowdsourced civic issue reporting and gamified resolution platform built for SIH 2026. | `JavaScript` `Node.js` `MongoDB` | `SIH 2026` |
-| **EduGuidance** | Career discovery portal helping students explore alternative streams, entrance exams, and scholarships. | `HTML/CSS` `Matter.js` `Express` `MongoDB` | [Live](https://kulkarniujesh-max.github.io/EDU-Guidence/index.html#home) |
-| **FairDrop** | High-concurrency ticket and seat allocation system built during CodeX Maharashtra. | `JavaScript` `Node.js` `Express` `MongoDB` | `Hackathon` |
-| **Personal Portfolio** | Minimalist monochrome portfolio featuring smooth scroll and micro-interactions. | `HTML5` `CSS3` `JavaScript` `GSAP` | [Live](https://atharvadjadhav.github.io/Portfolio/) |
+  I design and engineer web systems at the intersection of brutalist
+  typography, interactive motion, and full-stack architecture.
+  
+  Based in Mumbai. Pursuing CSE (AI & ML). Building things that move
+  with intent and scale without noise.
+```
 
 ---
 
-### `// TECH STACK`
+### `01 / SELECTED EXHIBITS`
 
-- **Frontend & Motion:** `HTML5` · `CSS3` · `JavaScript (ES6+)` · `GSAP` · `Three.js` · `Matter.js` · `Locomotive Scroll`
-- **Backend & Databases:** `Node.js` · `Express.js` · `MySQL` · `MongoDB` · `REST APIs`
-- **Languages:** `JavaScript` · `Python` · `C` · `C++` · `Java` · `SQL`
-- **Design & Tools:** `Figma` · `Blender` · `Git` · `GitHub` · `MySQL Workbench` · `Render`
+<br>
+
+> **`EXHIBIT 01`** &nbsp;—&nbsp; [**SMART ROSTER SYSTEM**](https://github.com/AtharvaDJadhav/smart-roster-system) &nbsp;·&nbsp; *[Live Installation ↗](https://smart-roster-system-2.onrender.com)*  
+> Automated workforce scheduling & conflict-resolution engine paired with a conversational Gemini AI command interface and instant PDF/Excel synthesis.  
+> `Node.js` &nbsp;`Express` &nbsp;`MySQL` &nbsp;`Gemini API` &nbsp;`Vanilla JS`
+
+<br>
+
+> **`EXHIBIT 02`** &nbsp;—&nbsp; [**PORTFOLIO // MONOCHROME**](https://github.com/AtharvaDJadhav/Portfolio) &nbsp;·&nbsp; *[Live Installation ↗](https://atharvadjadhav.github.io/Portfolio/)*  
+> An exploration of Swiss grid layouts, stark black-and-white contrast, and choreographed scroll physics.  
+> `HTML5` &nbsp;`CSS3` &nbsp;`JavaScript` &nbsp;`GSAP`
+
+<br>
+
+> **`EXHIBIT 03`** &nbsp;—&nbsp; [**EDUGUIDANCE**](https://github.com/kulkarniujesh-max/EDU-Guidence) &nbsp;·&nbsp; *[Live Installation ↗](https://kulkarniujesh-max.github.io/EDU-Guidence/index.html#home)*  
+> Interactive career discovery platform featuring 2D rigid-body physics elements and curated academic pathways.  
+> `Matter.js` &nbsp;`Node.js` &nbsp;`Express` &nbsp;`MongoDB`
+
+<br>
+
+> **`EXHIBIT 04`** &nbsp;—&nbsp; **CIVICSYNC (NAGARDRISHTI)** &nbsp;·&nbsp; *SIH 2026 National Round*  
+> Crowdsourced urban reporting architecture built with Team Horizon to turn civic friction into verifiable action.  
+> `JavaScript` &nbsp;`Node.js` &nbsp;`MongoDB` &nbsp;`System Design`
 
 ---
 
-### `// GITHUB METRICS`
+### `02 / INSTRUMENTATION`
+
+```text
+  SURFACE & MOTION   │ HTML5 · CSS3 · JavaScript · GSAP · Three.js · Matter.js
+  CORE & PERSISTENCE │ Node.js · Express.js · MySQL · MongoDB · REST APIs
+  COMPUTATION        │ Python · C · C++ · Java · SQL
+  CRAFT & ATELIER    │ Figma · Blender · Git · MySQL Workbench · Render
+```
+
+---
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AtharvaDJadhav&show_icons=true&theme=monochrome&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=ffffff" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AtharvaDJadhav&layout=compact&theme=monochrome&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e" />
+```text
+┌──────────────────────────────────────────────────────────────────────┐
+│  STATUS : OPEN TO FULL-STACK & CREATIVE ENGINEERING INTERNSHIPS      │
+│  ORIGIN : 19.0760° N, 72.8777° E  //  MUMBAI, IN                     │
+└──────────────────────────────────────────────────────────────────────┘
+```
+
+*“Simplicity is about subtracting the obvious and adding the meaningful.”*
 
 </div>
